@@ -1,0 +1,15 @@
+/.quarto/
+/_site/
+.DS_Store
+
+**/*.quarto_ipynb
+
+# 之前生成的压缩版，已不再使用，可以删掉
+images/photos/
+# 原图（网页用 images/web/ 里的版本）
+images/IMG_1410.jpg
+images/小孩.jpg
+images/情侣.jpg
+images/猫猫我啊撑不住了.jpg
+images/王克桢俯拍.jpg
+images/黑天鹅事件.jpg

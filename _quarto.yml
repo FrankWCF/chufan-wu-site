@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME          # 让自定义域名在每次发布后保留
+    - files/         # CV、论文 PDF 等
+
+website:
+  title: "Chufan Wu"
+  site-url: "https://www.chufan-wu.com"
+  description: "Chufan Wu (吴楚凡) — PhD student in Economics, University of Minnesota."
+  search: false
+  favicon: images/favicon-cw-econ.png   # 备选：favicon-cw.png / favicon-wu.png / favicon-cw-white.png
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: chinese.qmd
+        text: Articles in Chinese
+      - href: personal.qmd
+        text: Personal
+    right:
+      - text: CV
+        href: files/cv.pdf
+      - icon: envelope
+        href: mailto:wu001513@umn.edu
+        aria-label: Email
+      # 有 GitHub 账号后取消注释：
+      # - icon: github
+      #   href: https://github.com/XXXX
+      #   aria-label: GitHub
+  page-footer:
+    center: "Chufan Wu · Department of Economics, University of Minnesota"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    grid:
+      body-width: 1000px   # 正文区域加宽（默认约 800px）
