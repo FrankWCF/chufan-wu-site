@@ -1,42 +1,48 @@
 ---
-title: "Chufan Wu<br><span class=\"name-zh\">(吴楚凡 Frank)</span>"
-pagetitle: "Chufan Wu (吴楚凡)"
+pagetitle: "Chufan Wu (吴楚凡) | Economics PhD Student, University of Minnesota"
+description: "Chufan Wu (吴楚凡) — PhD student in Economics at the University of Minnesota. Family economics, labor economics, and political economy."
 image: images/IMG_3639.JPG
-about:
-  template: trestles
-  image-shape: rounded
-  image-width: 11em
-  links:
-    - icon: file-earmark-person
-      text: CV
-      href: files/cv.pdf
-    - icon: journal-text
-      text: SSRN
-      href: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6260082
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/chufan-wu-87a0411b4
-    # 有了再取消注释：
-    # - icon: mortarboard
-    #   text: Google Scholar
-    #   href: https://scholar.google.com/citations?user=XXXX
-    # - icon: github
-    #   text: GitHub
-    #   href: https://github.com/XXXX
 ---
-## About Me
 
-I am a third-year PhD student in Economics at the University of Minnesota, Twin Cities. I received an M.A. in Economics from the University of Minnesota (en route to the Ph.D.) and a B.A. in Economics from Peking University.
+::::: {.home-grid}
+
+:::: {.home-photo-wrap}
+![](images/IMG_3639.JPG){.home-photo fig-alt="Chufan Wu"}
+::::
+
+:::: {.home-main}
+```{=html}
+<div class="home-name" role="heading" aria-level="1">Chufan Wu</div>
+<p class="home-name-zh">(吴楚凡 Frank)</p>
+```
+
+::: {.home-sub}
+Ph.D. Student in Economics\
+University of Minnesota
+:::
+
+I am a third-year Ph.D. student in the Department of Economics at the University of Minnesota, Twin Cities, working in **family economics**, **labor economics**, and **political economy**. I received an M.A. in Economics from the University of Minnesota (en route to the Ph.D.) and a B.A. in Economics from Peking University.
 
 My first name is pronounced "True Fan."
 
-## Research Interests
+::: {.home-buttons}
+[CV](files/cv.pdf)
+[Email](mailto:wu001513@umn.edu)
+[`<i class="bi bi-github"></i>`{=html} GitHub](https://github.com/FrankWCF)
+[`<i class="bi bi-linkedin"></i>`{=html} LinkedIn](https://www.linkedin.com/in/chufan-wu-87a0411b4)
+:::
+::::
 
-Family Economics, Labor Economics, Political Economy
+:::: {.home-contact}
+[Contact]{.home-label}
 
-## Contact
+Department of Economics,\
+University of Minnesota\
+4-101 Hanson Hall\
+1925 Fourth Street South\
+Minneapolis, MN 55455
 
-Department of Economics, University of Minnesota\
-4-101 Hanson Hall, 1925 Fourth Street South, Minneapolis, MN 55455
 
-chufan dot wu dot pku at gmail dot com \| wu001513 at umn dot edu
+::::
+
+:::::

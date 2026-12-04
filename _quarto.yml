@@ -12,28 +12,19 @@ website:
   search: false
   favicon: images/favicon-cw-econ.png   # 备选：favicon-cw.png / favicon-wu.png / favicon-cw-white.png
   navbar:
-    background: light
-    left:
+    background: "#ffffff"
+    foreground: "#1c1c1c"
+    right:
       - href: index.qmd
         text: Home
       - href: research.qmd
         text: Research
       - href: teaching.qmd
         text: Teaching
-      - href: chinese.qmd
-        text: Articles in Chinese
       - href: personal.qmd
         text: Personal
-    right:
-      - text: CV
-        href: files/cv.pdf
-      - icon: envelope
-        href: mailto:wu001513@umn.edu
-        aria-label: Email
-      # 有 GitHub 账号后取消注释：
-      # - icon: github
-      #   href: https://github.com/XXXX
-      #   aria-label: GitHub
+      - href: chinese.qmd
+        text: Articles in Chinese
   page-footer:
     center: "Chufan Wu · Department of Economics, University of Minnesota"
 

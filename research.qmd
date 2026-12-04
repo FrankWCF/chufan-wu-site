@@ -4,11 +4,16 @@ title: "Research"
 
 ## Working Paper
 
-**When Monitoring Backfires: Dual Audiences and Statistical Manipulation**\
-[[PDF]] [[SSRN]] [[Appendix]]
+**When Monitoring Backfires: Dual Audiences and Statistical Manipulation**
 
 ::: {.abstract}
-**Abstract.** TODO：把摘要粘贴到这里。
+**Accepted But Not Presented:** 2026 EEA-ESEM;
+Royal Economic Society Annual Conference 2026
+
+
+
+<!-- TODO：把摘要粘贴到这里。 -->
+
 :::
 
 <!--
