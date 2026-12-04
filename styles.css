@@ -27,14 +27,6 @@ h2 {
   padding-bottom: 0.3rem;
 }
 
-/* 导航栏和页脚用无衬线体 */
-.navbar, .nav-footer, .about-link {
-  font-family: var(--sans);
-}
-
-.navbar {
-  font-weight: 500;
-}
 
 /* 链接：UMN 深红色 */
 a {
@@ -43,41 +35,15 @@ a {
 a:hover {
   color: #5a0013;
 }
-.navbar .nav-link.active {
-  color: var(--umn-maroon) !important;
-}
 
 /* 论文摘要：稍小、灰色 */
 .abstract {
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  font-style: italic;
   color: #444;
   margin: 0.5rem 0 1.5rem 0;
 }
 
-/* 首页：左栏（照片+名字）往左挪进页边空白，右栏保持宽 */
-@media (min-width: 992px) {
-  div.quarto-about-trestles {
-    margin-left: -100px;   /* 整体往左挪多少；不要超过 110px，否则窄屏会出界 */
-  }
-  div.quarto-about-trestles .about-entity {
-    flex: 0 0 280px;       /* 左栏宽度 */
-    min-width: 0;
-  }
-}
-/* 名字下面的中文名：小一号、灰色 */
-.name-zh {
-  font-size: 0.6em;
-  color: #555;
-}
-/* 名字下方的按钮：三个放一行 */
-div.quarto-about-trestles .about-entity .about-links {
-  column-gap: 0.4em;
-  flex-wrap: nowrap;
-}
-div.quarto-about-trestles .about-entity .about-link {
-  font-size: 0.75em;
-  padding: 0.2em 0.45em;
-}
 /* 摄影作品：统一 4:3 显示，原图不变，只在网页上裁切 */
 img.photo-43 {
   width: 100%;
@@ -105,4 +71,148 @@ main h2 {
 div.quarto-about-trestles h2 {
   color: var(--umn-maroon);
   font-weight: 500;
+}
+
+/* ===== 导航栏：白底、衬线体、当前页深红下划线 ===== */
+.navbar {
+  font-family: var(--serif);
+  border-bottom: 1px solid #e5e5e5;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  font-family: var(--serif);
+  font-weight: 600;
+  color: #1c1c1c !important;
+  font-size: 1.25rem;
+}
+.navbar .nav-link {
+  font-size: 1.05rem;
+  color: #555 !important;
+  padding-bottom: 0.15rem !important;
+  border-bottom: 2px solid transparent;
+  margin: 0 0.5rem;
+}
+.navbar .nav-link:hover {
+  color: var(--umn-maroon) !important;
+}
+.navbar .nav-link.active {
+  color: var(--umn-maroon) !important;
+  border-bottom-color: var(--umn-maroon);
+}
+
+/* ===== 页脚 ===== */
+.nav-footer {
+  font-family: var(--serif);
+  border-top: 1px solid #e5e5e5;
+  color: #555;
+}
+
+/* ===== 首页 ===== */
+.home-grid {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "photo   main"
+    "contact main";
+  column-gap: 3.5rem;
+  margin-top: 2.5rem;
+}
+.home-photo-wrap { grid-area: photo; }
+.home-main       { grid-area: main; }
+.home-contact    { grid-area: contact; }
+img.home-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+.home-photo-wrap .quarto-figure, .home-photo-wrap figure, .home-photo-wrap p {
+  margin: 0;
+}
+.home-contact {
+  margin-top: 2.2rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #555;
+}
+.home-label {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #444;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1rem;
+}
+.home-name {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 2.6rem;
+  color: var(--umn-maroon);
+  margin: 0;
+  line-height: 1.15;
+  border: none;
+}
+p.home-name-zh {
+  font-size: 1.15rem;
+  color: #666;
+  margin: 0.2rem 0 0.8rem 0;
+}
+.home-sub {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 1.8rem;
+}
+.home-main p {
+  font-size: 1.15rem;
+  line-height: 1.75;
+}
+.home-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.8rem;
+}
+.home-buttons p {
+  display: contents;
+}
+.home-buttons a {
+  border: 1.5px solid #c9a3aa;
+  border-radius: 999px;
+  padding: 0.35rem 1.1rem;
+  text-decoration: none;
+  font-size: 1rem;
+  color: var(--umn-maroon);
+  transition: background 0.15s;
+}
+.home-buttons a:hover {
+  background: #f7eef0;
+  border-color: var(--umn-maroon);
+}
+
+/* 手机上改成上下排列 */
+@media (max-width: 767.98px) {
+  .home-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: "photo" "main" "contact";
+    row-gap: 2rem;
+  }
+  .home-photo-wrap {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+  .home-contact {
+    margin-top: 0;
+  }
+  .home-name {
+    font-size: 2.1rem;
+  }
 }
