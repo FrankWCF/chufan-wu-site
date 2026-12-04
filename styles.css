@@ -160,6 +160,7 @@ img.home-photo {
   border: none;
 }
 p.home-name-zh {
+  font-family: var(--serif);
   font-size: 1.15rem;
   color: #666;
   margin: 0.2rem 0 0.8rem 0;
