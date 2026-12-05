@@ -10,7 +10,7 @@
 
 body {
   font-family: var(--serif);
-  font-size: 1.1rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: #1c1c1c;
 }
@@ -85,10 +85,10 @@ div.quarto-about-trestles h2 {
   font-family: var(--serif);
   font-weight: 600;
   color: #1c1c1c !important;
-  font-size: 1.25rem;
+  font-size: 1.2rem;
 }
 .navbar .nav-link {
-  font-size: 1.05rem;
+  font-size: 1rem;
   color: #555 !important;
   padding-bottom: 0.15rem !important;
   border-bottom: 2px solid transparent;
@@ -135,7 +135,7 @@ img.home-photo {
 }
 .home-contact {
   margin-top: 2.2rem;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   line-height: 1.75;
   color: #555;
 }
@@ -153,7 +153,7 @@ img.home-photo {
 .home-name {
   font-family: var(--serif);
   font-weight: 700;
-  font-size: 2.6rem;
+  font-size: 2.4rem;
   color: var(--umn-maroon);
   margin: 0;
   line-height: 1.15;
@@ -161,18 +161,18 @@ img.home-photo {
 }
 p.home-name-zh {
   font-family: var(--serif);
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   color: #666;
   margin: 0.2rem 0 0.8rem 0;
 }
 .home-sub {
   color: #666;
-  font-size: 1.1rem;
+  font-size: 1rem;
   line-height: 1.7;
   margin-bottom: 1.8rem;
 }
 .home-main p {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   line-height: 1.75;
 }
 .home-buttons {
@@ -189,7 +189,7 @@ p.home-name-zh {
   border-radius: 999px;
   padding: 0.35rem 1.1rem;
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: var(--umn-maroon);
   transition: background 0.15s;
 }
