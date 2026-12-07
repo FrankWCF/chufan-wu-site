@@ -4,9 +4,9 @@
 
 **/*.quarto_ipynb
 
-# 之前生成的压缩版，已不再使用，可以删掉
+# unused
 images/photos/
-# 原图（网页用 images/web/ 里的版本）
+# full-size originals (site uses images/web/)
 images/IMG_1410.jpg
 images/小孩.jpg
 images/情侣.jpg

@@ -13,10 +13,6 @@ Guitar, Chinese folk songs, basketball, and photography.
 
 ## Selected Photography
 
-<!-- 用的是 images/web/ 里的网页版（长边 3000px，保留色彩配置，颜色不变）；原图在 images/ 里不上传。
-     网页上统一按 4:3 显示（CSS 裁切，原文件不变）。
-     想调整某张的取景，在 {} 里加 style="object-position: 50% 40%;"，第二个数越小越靠上。 -->
-
 ::: {layout-ncol=3}
 ![](images/web/IMG_1410.jpg){.photo-43}
 

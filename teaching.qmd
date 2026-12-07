@@ -13,4 +13,3 @@ title: "Teaching"
 - Behavioral Economics (Fall 2023)
 - Behavioral Finance (Fall 2022)
 
-<!-- 可以在每门课后面补上学期，例如 "(Fall 2025)" -->

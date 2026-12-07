@@ -2,15 +2,15 @@ project:
   type: website
   output-dir: _site
   resources:
-    - CNAME          # 让自定义域名在每次发布后保留
-    - files/         # CV、论文 PDF 等
+    - CNAME
+    - files/
 
 website:
   title: "Chufan Wu"
   site-url: "https://www.chufan-wu.com"
   description: "Chufan Wu (吴楚凡) — PhD student in Economics, University of Minnesota."
   search: false
-  favicon: images/favicon-cw-econ.png   # 备选：favicon-cw.png / favicon-wu.png / favicon-cw-white.png
+  favicon: images/favicon-cw-econ.png
   navbar:
     background: "#ffffff"
     foreground: "#1c1c1c"
@@ -34,4 +34,4 @@ format:
     css: styles.css
     toc: false
     grid:
-      body-width: 1000px   # 正文区域加宽（默认约 800px）
+      body-width: 1000px
