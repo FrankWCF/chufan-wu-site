@@ -1,5 +1,4 @@
-/* 字体：正文和标题用 Source Serif 4，导航栏用 Source Sans 3（与参考网站相同）
-   中文回退到宋体系衬线字体 */
+/* Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Source+Sans+3:wght@400;500;600&display=swap");
 
 :root {
@@ -28,7 +27,7 @@ h2 {
 }
 
 
-/* 链接：UMN 深红色 */
+/* Links */
 a {
   color: var(--umn-maroon);
 }
@@ -36,7 +35,7 @@ a:hover {
   color: #5a0013;
 }
 
-/* 论文摘要：稍小、灰色 */
+/* Abstracts */
 .abstract {
   font-size: 0.85rem;
   font-style: italic;
@@ -44,36 +43,36 @@ a:hover {
   margin: 0.5rem 0 1.5rem 0;
 }
 
-/* 摄影作品：统一 4:3 显示，原图不变，只在网页上裁切 */
+/* Photo gallery: 4:3 crop */
 img.photo-43 {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-/* 页面标题与导航栏、正文之间多留些空白 */
+/* Page title spacing */
 #title-block-header {
   margin-top: 1.5rem;
   margin-bottom: 2rem;
 }
-/* 首页的名字不受上面这条影响 */
+
 div.quarto-about-trestles #title-block-header {
   margin-top: 0;
   margin-bottom: 1rem;
 }
 
-/* 各页面的分栏标题（Working Paper、Teaching Assistant… 等）用 UMN 深红色 */
+/* Section headings */
 main h2 {
   color: var(--umn-maroon);
   font-weight: 600;
 }
-/* 首页右栏的小标题保持黑色 */
+
 div.quarto-about-trestles h2 {
   color: var(--umn-maroon);
   font-weight: 500;
 }
 
-/* ===== 导航栏：白底、衬线体、当前页深红下划线 ===== */
+/* ===== Navbar ===== */
 .navbar {
   font-family: var(--serif);
   border-bottom: 1px solid #e5e5e5;
@@ -102,14 +101,14 @@ div.quarto-about-trestles h2 {
   border-bottom-color: var(--umn-maroon);
 }
 
-/* ===== 页脚 ===== */
+/* ===== Footer ===== */
 .nav-footer {
   font-family: var(--serif);
   border-top: 1px solid #e5e5e5;
   color: #555;
 }
 
-/* ===== 首页 ===== */
+/* ===== Home ===== */
 .home-grid {
   display: grid;
   grid-template-columns: 270px 1fr;
@@ -198,7 +197,7 @@ p.home-name-zh {
   border-color: var(--umn-maroon);
 }
 
-/* 手机上改成上下排列 */
+/* Mobile */
 @media (max-width: 767.98px) {
   .home-grid {
     grid-template-columns: 1fr;
