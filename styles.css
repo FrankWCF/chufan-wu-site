@@ -216,3 +216,39 @@ p.home-name-zh {
     font-size: 2.1rem;
   }
 }
+
+/* ===== Research: papers ===== */
+.paper {
+  margin-bottom: 1.6rem;
+}
+.paper p {
+  margin-bottom: 0.3rem;
+}
+.paper-note {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #555;
+}
+details.abstract {
+  margin-top: 0.2rem;
+}
+details.abstract summary {
+  display: inline-block;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--umn-maroon);
+  border: 1px solid #c9a3aa;
+  border-radius: 999px;
+  padding: 0.05rem 0.75rem;
+  list-style: none;
+  user-select: none;
+  font-style: normal;
+}
+details.abstract summary::-webkit-details-marker { display: none; }
+details.abstract summary:hover { background: #f7eef0; }
+details.abstract p {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #444;
+  margin-top: 0.7rem;
+}
